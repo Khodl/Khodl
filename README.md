@@ -9,7 +9,6 @@
 | [Busted](https://busted.ch)  | 🚀 Growing | 2013 | Crowd-sourced alert system for public transportation |
 | [Ports du Léman](https://ports-du-leman.ch)  | 🚀 Growing | 2024 | Directory for Lake Geneva |
 | [Super Logeur](https://superlogeur.ch)  | 🌱 Launching | 2024 | Apartment finder |
-| [Recochat](https://recochat.com)  | ⚙️ Running | 2022 | Tailored product advisor |
 | [ProptechList](https://proptechlist.com)  | ⚙️ Running | 2018 | Database of startups and services in real estate |
 | [Screensoap](https://screensoap.com)  | ⚙️ Running | 2019 | Simple screenshot API |
 | Sans-Sursis  | 🌱 Relaunching | 2006 | _Prison Break_ inspired browser game |
@@ -20,6 +19,7 @@
 | Proptech Events  | ⌛️ Idle  | 2019 | Tailored calendar for real estate events |
 | Messengers.io  | ⌛️ Idle | 2016 | Omni-channel messaging API |
 | Chatbot.me  | ⌛️ Idle | 2016 | Landing page for conversational agents |
+| Recochat  | 💀 Dead | 2022 | Tailored product advisor |
 | Muffilm  | 💀 Dead | 2020 | Movie night facilitator |
 | Biceps.io  | 💀 Dead  | 2019 | Home workout tracker |
 | Investboy | 💀 Dead | 2018 | Algorithmic stock recommendation |
