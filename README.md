@@ -6,9 +6,9 @@
 | [UN Talent](https://untalent.org)  | ⚙️ Running | 2020 | Job aggregator for open positions in the UN |
 | [Super Logeur](https://superlogeur.ch)  | 🚀 Growing | 2026 | Apartment finder |
 | Job boards  | 🚀 Growing  | 2025 | A private SaaS to manage job boards |
-| [Unfraud](https://unfraud.org)  | 🚀 Growing | 2022 | Suspicious email and url verification for IGOs and NGOs |
+| [Unfraud](https://unfraud.org)  | ⚙️ Running | 2022 | Suspicious email and url verification for IGOs and NGOs |
 | Colleagues.org  | 🌱 Launching | 2025 | Impactful networking in international organisations |
-| [Busted](https://busted.ch)  | 🚀 Growing | 2013 | Crowd-sourced alert system for public transportation |
+| [Busted](https://busted.ch)  | ⚙️ Running | 2013 | Crowd-sourced alert system for public transportation |
 | [Ports du Léman](https://ports-du-leman.ch)  | 🚀 Growing | 2024 | Directory for Lake Geneva |
 | [ProptechList](https://proptechlist.com)  | ⚙️ Running | 2018 | Database of startups and services in real estate |
 | [Screensoap](https://screensoap.com)  | ⚙️ Running | 2019 | Simple screenshot API |
